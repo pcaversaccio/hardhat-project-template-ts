@@ -202,7 +202,7 @@ importers:
         version: 1.10.0(@nomicfoundation/hardhat-verify@2.1.4(hardhat@2.30.0(supports-color@8.1.1)(ts-node@10.9.2(@types/node@26.6.11)(typescript@6.0.3))(typescript@6.0.3))(supports-color@8.1.1))(encoding@0.1.14)(hardhat@2.30.0(supports-color@8.1.1)(ts-node@10.9.2(@types/node@26.6.11)(typescript@6.0.3))(typescript@6.0.3))(supports-color@8.1.1)
       '@nomicfoundation/hardhat-chai-matchers':
         specifier: ^2.1.2
-        version: 2.1.2(@nomicfoundation/hardhat-ethers@3.1.4(ethers@6.17.0)(hardhat@2.30.0(supports-color@8.1.1)(ts-node@10.9.2(@types/node@26.6.11)(typescript@6.0.3))(typescript@6.0.3))(supports-color@8.1.1))(chai@4.5.0)(ethers@6.17.0)(hardhat@2.30.0(supports-color@8.1.1)(ts-node@10.9.2(@types/node@26.6.11)(typescript@6.0.3))(typescript@6.0.3))
+        version: 2.1.2(@nomicfoundation/hardhat-ethers@3.1.4(ethers@6.17.0)(hardhat@2.30.0(supports-color@8.1.1)(ts-node@10.9.2(@types/node@26.6.11)(typescript@6.0.3))(typescript@6.0.3))(supports-color@8.1.1))(chai@6.3.0)(ethers@6.17.0)(hardhat@2.30.0(supports-color@8.1.1)(ts-node@10.9.2(@types/node@26.6.11)(typescript@6.0.3))(typescript@6.0.3))
       '@nomicfoundation/hardhat-ethers':
         specifier: ^3.1.4
         version: 3.1.4(ethers@6.17.0)(hardhat@2.30.0(supports-color@8.1.1)(ts-node@10.9.2(@types/node@26.6.11)(typescript@6.0.3))(typescript@6.0.3))(supports-color@8.1.1)
@@ -249,8 +249,8 @@ importers:
         specifier: ^26.6.11
         version: 26.6.11
       chai:
-        specifier: ^4.5.0
-        version: 4.5.0
+        specifier: ^6.3.0
+        version: 6.3.0
       eslint:
         specifier: ^10.16.0
         version: 10.16.0(supports-color@8.1.1)
@@ -1863,6 +1863,10 @@ packages:
   chai@4.5.0:
     resolution: {integrity: sha512-RITGBfijLkBddZvnn8jdqoTypxvqbOLYQkGGxXzeFjVHvudaPw0HNFD9x928/eUwYWd2dPCugVqspGALTZZQKw==}
     engines: {node: '>=4'}
+
+  chai@6.3.0:
+    resolution: {integrity: sha512-XWAtwJ6OHO+tj0EKCs0Y2UamnyOxseZWltU4x2U2wh8g4AigdjwvtUjvLP2tqkA/avxHEtzxNaqGq/YGNwckKg==}
+    engines: {node: '>=18'}
 
   chalk@2.4.2:
     resolution: {integrity: sha512-Mti+f9lpJNcwF4tWV8/OrTTtF1gZi+f8FqlyAdouralcFWFQWF2+NgCHShjkCb+IFBLq9buZwE1xckQU4peSuQ==}
@@ -5000,12 +5004,12 @@ snapshots:
       '@nomicfoundation/edr-linux-x64-musl': 0.26.0
       '@nomicfoundation/edr-win32-x64-msvc': 0.26.0
 
-  '@nomicfoundation/hardhat-chai-matchers@2.1.2(@nomicfoundation/hardhat-ethers@3.1.4(ethers@6.17.0)(hardhat@2.30.0(supports-color@8.1.1)(ts-node@10.9.2(@types/node@26.6.11)(typescript@6.0.3))(typescript@6.0.3))(supports-color@8.1.1))(chai@4.5.0)(ethers@6.17.0)(hardhat@2.30.0(supports-color@8.1.1)(ts-node@10.9.2(@types/node@26.6.11)(typescript@6.0.3))(typescript@6.0.3))':
+  '@nomicfoundation/hardhat-chai-matchers@2.1.2(@nomicfoundation/hardhat-ethers@3.1.4(ethers@6.17.0)(hardhat@2.30.0(supports-color@8.1.1)(ts-node@10.9.2(@types/node@26.6.11)(typescript@6.0.3))(typescript@6.0.3))(supports-color@8.1.1))(chai@6.3.0)(ethers@6.17.0)(hardhat@2.30.0(supports-color@8.1.1)(ts-node@10.9.2(@types/node@26.6.11)(typescript@6.0.3))(typescript@6.0.3))':
     dependencies:
       '@nomicfoundation/hardhat-ethers': 3.1.4(ethers@6.17.0)(hardhat@2.30.0(supports-color@8.1.1)(ts-node@10.9.2(@types/node@26.6.11)(typescript@6.0.3))(typescript@6.0.3))(supports-color@8.1.1)
       '@types/chai-as-promised': 7.1.8
-      chai: 4.5.0
-      chai-as-promised: 7.1.2(chai@4.5.0)
+      chai: 6.3.0
+      chai-as-promised: 7.1.2(chai@6.3.0)
       deep-eql: 4.1.4
       ethers: 6.17.0
       hardhat: 2.30.0(supports-color@8.1.1)(ts-node@10.9.2(@types/node@26.6.11)(typescript@6.0.3))(typescript@6.0.3)
@@ -6358,9 +6362,9 @@ snapshots:
     dependencies:
       nofilter: 3.1.0
 
-  chai-as-promised@7.1.2(chai@4.5.0):
+  chai-as-promised@7.1.2(chai@6.3.0):
     dependencies:
-      chai: 4.5.0
+      chai: 6.3.0
       check-error: 1.0.3
 
   chai@4.5.0:
@@ -6372,6 +6376,8 @@ snapshots:
       loupe: 2.3.7
       pathval: 1.1.1
       type-detect: 4.1.0
+
+  chai@6.3.0: {}
 
   chalk@2.4.2:
     dependencies:
