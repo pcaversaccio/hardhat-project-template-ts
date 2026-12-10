@@ -2,7 +2,7 @@
   "contracts/lib/forge-std": {
     "branch": {
       "name": "master",
-      "rev": "15b2df92a05d4d2f76a06653872fefb287e0e01c"
+      "rev": "0f3a88a9538104c733032f353a1b29d91efc727d"
     }
   }
 }
